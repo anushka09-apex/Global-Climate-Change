@@ -1,0 +1,11 @@
+# climate_analysis/_init_.py
+
+from .data_processor import ClimateDataProcessor
+from .visualizer import ClimateVisualizer
+
+_version_ = '1.0.0'
+
+_all_ = [
+    'ClimateDataProcessor',
+    'ClimateVisualizer'
+]
